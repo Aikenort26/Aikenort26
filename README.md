@@ -8,10 +8,12 @@
 
 <br/>
 
+![PhD](https://img.shields.io/badge/Doctorado%20en%20curso-UPV%20Valencia-4C1D95?style=flat-square)
 ![MSc](https://img.shields.io/badge/M.Sc.-Ingenier%C3%ADa%20Civil%20(U.%20Cartagena)-6D28D9?style=flat-square&logo=googlescholar&logoColor=white)
 
 <br/>
 
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1577-6595)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aiken-ortega-heredia/)
 [![GitHub](https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aikenort26)
 
@@ -27,7 +29,7 @@
 
 ## About Me
 
-Ingeniero Civil (Universidad de Cartagena) con enfoque en sistemas hidráulicos presurizados, actualmente Asesor Técnico Hidráulico en Aguas de Bolívar y CEO de Ingenova SAS, consultora de recursos hidráulicos y APSB en Bolívar y el archipiélago de Providencia y Santa Catalina. En paralelo curso M.Sc. en Ingeniería Civil (U. Cartagena, tesis en fase de cierre).
+Ingeniero Civil (Universidad de Cartagena) con enfoque en sistemas hidráulicos presurizados, actualmente Asesor Técnico Hidráulico en Aguas de Bolívar y CEO de Ingenova SAS, consultora de recursos hidráulicos y APSB en Bolívar y el archipiélago de Providencia y Santa Catalina. M.Sc. en Ingeniería Civil (Universidad de Cartagena, 2026) y estudiante de doctorado en la Universitat Politècnica de València (UPV).
 
 Mi línea de investigación combina hidráulica de transitorios (llenado/vaciado de tuberías presurizadas, golpe de ariete, bolsas de aire) con Machine Learning aplicado a modelos predictivos. Además desarrollo herramientas propias (FastAPI + React, Streamlit) que convierten flujos de cálculo normativo (Resolución 0330) en productos web usables por consultores.
 
@@ -38,6 +40,22 @@ Open To:
   - Desarrollo de herramientas ingeniería + IA
   - Contratos APSB (agua potable y saneamiento básico)
 ```
+
+---
+
+## Publicaciones
+
+**Artículos en revistas**
+
+1. **Ortega-Heredia, A. H.**, Coronado-Hernández, O. E., & Fuertes-Miquel, V. S. (2026). *Simulation-Driven Screening and Machine Learning Surrogate Modelling of Water Pipeline Start-Up and Filling Operations for Engineering Design Support*. Designs, 10(2), 39. [doi.org/10.3390/designs10020039](https://doi.org/10.3390/designs10020039) · **Primer autor**
+2. Deulofeuth-Carrera, C. D., Coronado-Hernández, O. E., **Ortega-Heredia, A. H.**, Pérez-Sánchez, M., & Ramos, H. M. (2026). *Data-Driven Assessment of Pipe Class Stiffness Under Sub-Atmospheric Pressure Conditions During Water Pipeline Emptying Operations*. Water, 18(23), 2982. [doi.org/10.3390/w18232982](https://doi.org/10.3390/w18232982)
+3. Narváez-Cuadro, M. A., **Ortega-Heredia, A. H.**, Saba, M., Torres Gil, L. K., & Coronado-Hernández, O. E. (2026). *Spatial Assessment of Asbestos Fiber Release Potential in a Post-Ban Urban Environment: Cartagena, Colombia*. Environments, 13(6), 289. [doi.org/10.3390/environments13060289](https://doi.org/10.3390/environments13060289) · [Geovisor](https://geovisor-asbesto.vercel.app)
+
+**Capítulo de libro**
+
+4. Quiñones-Bolaños, E. E., Narváez-Cuadro, M. A., **Ortega-Heredia, A. H.**, Montero-Acosta, M. C., & Bustillo-LeCompte, C. (2024). *Risks and Benefits of Point-of-Use Water Filters in Developing Cities: The Case of Cartagena, Colombia*. En Urban Pollution: Environmental Challenges in Healthy Modern Cities. IntechOpen. [doi.org/10.5772/intechopen.1007570](https://doi.org/10.5772/intechopen.1007570)
+
+Lista completa en [ORCID 0009-0001-1577-6595](https://orcid.org/0009-0001-1577-6595).
 
 ---
 
@@ -102,7 +120,6 @@ Aplicación Streamlit que automatiza el diseño hidráulico de sistemas de acued
 | **Stack** | Python, Streamlit |
 | **Estado** | Desplegada — acucalc-ras.streamlit.app |
 | **Alcance** | Plan de 4 bloques de funcionalidad (Bloque A cerrado) |
-| **Repositorio** | [github.com/Aikenort26/acucalc](https://github.com/Aikenort26/acucalc) |
 
 Reemplaza flujos manuales de Excel por una herramienta web que prerrevisa diseños de acueducto contra la normativa Res. 0330, pensada para consultores y municipios.
 
@@ -244,6 +261,7 @@ Open To:
 
 <div align="center">
 
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1577-6595)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aiken-ortega-heredia/)
 [![GitHub](https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aikenort26)
 
